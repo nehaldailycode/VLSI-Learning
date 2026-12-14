@@ -25,3 +25,5 @@ To learn VLSI design and semiconductor technology.
 To develop practical skills in VLSI design and build electronics projects.
 
 **Learn. Design. Innovate.**
+## Project Status
+This project is developed by Nehal.
