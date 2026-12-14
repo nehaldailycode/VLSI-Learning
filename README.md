@@ -26,3 +26,5 @@ To develop practical skills in VLSI design and build electronics projects.
 
 **Learn. Design. Innovate.**
 This project is developed by Nehal M P for VLSI learning.
+## Project Status
+Task 03 completed successfully
